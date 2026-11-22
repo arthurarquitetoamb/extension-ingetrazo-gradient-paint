@@ -117,15 +117,8 @@ LICENSE
 
 ## License
 
-This project is distributed under the GNU General Public License, version 3 only (**GPL-3.0-only**).
-
-Include a `LICENSE` file in the repository root with the complete official text available at:
-https://www.gnu.org/licenses/gpl-3.0.txt
-
-Add the following identifier at the beginning of the Python file:
-
-```python
-# SPDX-License-Identifier: GPL-3.0-only
+Este projeto é licenciado sob a
+[GPL-3.0-or-later](https://spdx.org/licenses/GPL-3.0-or-later.html).
 ```
 
 Preserve existing copyright and licence notices in third-party code. The software is provided without warranty, as defined by the terms of GPLv3.
