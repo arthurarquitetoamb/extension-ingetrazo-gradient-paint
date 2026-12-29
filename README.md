@@ -6,7 +6,6 @@ An IngeTrazo extension that paints gradients directly on selected faces.
 
 ## Features
 
-- **Surface Paint** fixed as the only painting mode.
 - **Per-face gradient** at the top of the panel and selected by default: each selected face is subdivided into gradient bands or elliptical rings inside its own outline.
 - **Across selected faces**: each selected face receives one colour from the gradient, which is suitable for curved surfaces made of several faces, such as the lateral wall of a cylinder.
 - **Around axis** and **Along axis** are the only surface directions.
@@ -32,12 +31,7 @@ Per-face subdivision uses Shapely when the IngeTrazo environment provides it, pr
 ## Installation on Windows
 
 1. Close IngeTrazo.
-2. Copy `gradient_materials.py` to the user plugins folder:
-
-```text
-%APPDATA%\ingetrazo\plugins\
-```
-
+2. Copy `gradient_materials.py` to the user plugins folder.
 3. Keep the file in only one plugins folder. Replace any previous copy and do not leave another `gradient_materials.py` in the program plugins folder, or the two copies can compete.
 4. Restart IngeTrazo.
 5. Open the **Gradient Paint** panel in the plugins window, or choose **Extensions > Gradient Paint...**.
