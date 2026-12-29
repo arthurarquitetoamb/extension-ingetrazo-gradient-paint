@@ -1,4 +1,4 @@
-# Gradient Paint for IngeTrazo
+# Gradient Paint
 
 An IngeTrazo extension that paints gradients directly on selected faces. 
 
